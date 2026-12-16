@@ -28,21 +28,26 @@ h1 {
 }
 
 .navbar {
-    background-color: #005da5;
+    border: #005da5;
+    background-color: burlywood;
     overflow: hidden;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 20px;
+    padding: 15px;
+    
 }
 .navbar a {
-    background-color: #8b69d0;
-    color: white;
+    color: rgb(0, 0, 0);
     border: none;
     padding: 10px 20px;
     border-radius: 5px;
     cursor: pointer;
+    text-decoration: none;
 }
 .navbar a:hover {
     background-color: #2e7d41;
+}
+.body {
+    margin: 0;
 }
