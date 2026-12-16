@@ -1,5 +1,5 @@
 var users = [
-    {
+    {   
         "name": "John Doe",
         "gender": "Male",
         "image": "john.png"
@@ -10,6 +10,7 @@ var users = [
         "image": "jane.png"
     }
 ];
+
 
 var curId = 0;
 function toggleUser(){
