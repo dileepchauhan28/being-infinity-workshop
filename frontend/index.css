@@ -19,9 +19,30 @@ h1 {
     padding: 15px;
     margin-bottom: 10px;
     border-radius: 30px;
+    cursor: pointer;
     
 
 }
 .card button:hover{
-    background-color: #4CAF50;
+    background-color: #357137;
+}
+
+.navbar {
+    background-color: #005da5;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.navbar a {
+    background-color: #8b69d0;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.navbar a:hover {
+    background-color: #2e7d41;
 }
